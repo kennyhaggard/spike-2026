@@ -1,0 +1,6 @@
+.spike_git_helper/
+__pycache__/
+.pytest_cache/
+*.pyc
+dist/
+build/

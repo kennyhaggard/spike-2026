@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spike-git-helper"
+version = "0.1.0"
+description = "Cross-platform import/export and Git helper for LEGO Spike llsp3 projects."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [
+  { name = "OpenAI Codex" }
+]
+
+[project.scripts]
+spike-git-helper = "spike_git_helper.cli:main"
+
+[tool.setuptools.package-data]
+spike_git_helper = ["assets/*.svg"]
